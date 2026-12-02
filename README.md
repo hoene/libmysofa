@@ -41,6 +41,12 @@ On Ubuntu, to install the required components, enter
 sudo apt install zlib1g-dev libcunit1-dev libcunit1-dev git build-essential cmake nodejs
 ```
 
+On openSUSE, enter
+
+```shell
+sudo zypper install zlib-devel cunit-devel git gcc gcc-c++ make cmake nodejs
+```
+
 Then, to compile enter following commands
 
 ```shell
